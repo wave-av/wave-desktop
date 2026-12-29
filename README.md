@@ -108,4 +108,4 @@ Full plan: `~/claude-hub/.claude/plans/wave-on-prem-layer/plan.md`.
 
 [MIT](./LICENSE) · Copyright © 2026 WAVE Online LLC.
 
-[plane]: https://github.com/wave-av/wave-foundation/blob/master/frameworks/protocol-plane/README.md
+[plane]: https://github.com/wave-av/wave-foundation-public/blob/main/frameworks/protocol-plane/README.md
