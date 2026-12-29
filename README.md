@@ -93,11 +93,9 @@ machine under their own credentials. See `CONTRIBUTING.md` and `.gitignore`.
 | W2 | OAuth + safeStorage + first encoder (SRT) | next |
 | W3 | Receivers tab (virtual NDI + virtual webcam) | pending |
 | W4 | Multiview grid + WebRTC push | pending |
-| W5 | OBS plugin (#163, separate repo) | pending |
-| W6 | vMix integration (#164) | pending |
-| W7 | Zoom / Teams / Meet bridge (#166) | pending |
-
-Full plan: `~/claude-hub/.claude/plans/wave-on-prem-layer/plan.md`.
+| W5 | OBS plugin (separate repo) | pending |
+| W6 | vMix integration | pending |
+| W7 | Zoom / Teams / Meet bridge | pending |
 
 ## Links
 
